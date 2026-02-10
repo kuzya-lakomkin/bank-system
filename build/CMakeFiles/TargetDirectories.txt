@@ -1,0 +1,9 @@
+/home/violettaboss/bank_system/build/CMakeFiles/bank_system.dir
+/home/violettaboss/bank_system/build/CMakeFiles/edit_cache.dir
+/home/violettaboss/bank_system/build/CMakeFiles/rebuild_cache.dir
+/home/violettaboss/bank_system/build/CMakeFiles/list_install_components.dir
+/home/violettaboss/bank_system/build/CMakeFiles/install.dir
+/home/violettaboss/bank_system/build/CMakeFiles/install/local.dir
+/home/violettaboss/bank_system/build/CMakeFiles/install/strip.dir
+/home/violettaboss/bank_system/build/CMakeFiles/bank_system_autogen_timestamp_deps.dir
+/home/violettaboss/bank_system/build/CMakeFiles/bank_system_autogen.dir

@@ -1,0 +1,53 @@
+services:
+  # PostgreSQL база данных
+  postgres:
+    image: postgres:15
+    container_name: bank_postgres
+    environment:
+      POSTGRES_DB: bankdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    networks:
+      - bank_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Qt приложение
+  bank_app:
+    build: .
+    container_name: bank_app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DISPLAY: ${DISPLAY}
+      QT_X11_NO_MITSHM: 1
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: bankdb
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - bank_data:/home/bankuser/.local/share
+      - ./data:/home/bankuser/data:rw
+    networks:
+      - bank_network
+    stdin_open: true
+    tty: true
+
+networks:
+  bank_network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  bank_data:
