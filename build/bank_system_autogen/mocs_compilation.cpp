@@ -2,4 +2,6 @@
 #include "UVLADIE3JM/moc_AuthManager.cpp"
 #include "UVLADIE3JM/moc_BankDAO.cpp"
 #include "UVLADIE3JM/moc_Database.cpp"
+#include "UVLADIE3JM/moc_DialogAuth.cpp"
 #include "UVLADIE3JM/moc_MainWindow.cpp"
+#include "UVLADIE3JM/moc_SqlManager.cpp"

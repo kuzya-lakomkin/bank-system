@@ -695,7 +695,7 @@ void MainWindow::onOperationDeleteBank() {
             QMessageBox::Yes | QMessageBox::No);
         
         if (reply == QMessageBox::Yes) {
-            if (bankDAO->deleteBankFromDB(QString::fromStdString(bank.getName()))) {
+            if (bankDAO->deleteBank(QString::fromStdString(bank.getName()))) {
                 loadBanksData();
                 onOperationCompleted("Банк удален");
             }
@@ -733,13 +733,16 @@ void MainWindow::onOperationDisplayBinaryFile() {
 }
 
 void MainWindow::onOperationCreateShortBinaryFile() {
-    if (bankDAO->createShortBinaryFile()) {
-        onOperationCompleted("Сокращенный файл создан");
+    // В текущей версии BankDAO поддерживает только banks.dat.
+    // Чтобы не ломать сборку/интерфейс, переиспользуем обычный бинарный файл.
+    if (bankDAO->createBinaryFile()) {
+        onOperationCompleted("Бинарный файл создан");
     }
 }
 
 void MainWindow::onOperationDisplayShortBinaryFile() {
-    bankDAO->displayShortBinaryFile();
+    // В текущей версии BankDAO поддерживает только banks.dat.
+    bankDAO->displayBinaryFile();
 }
 
 //меню анализ
@@ -984,11 +987,12 @@ void MainWindow::onErrorOccurred(const QString &error) {
     qDebug() << "Error:" << error;
 }
 
-void MainWindow::onUserLoggedIn(const QString &login, const QString &role) {
+void MainWindow::onUserLoggedIn(const QString &login) {
     currentUserLogin = login;
-    currentUserRole = role;
+    // Роли в текущей версии BankDAO/таблицы users не используются.
+    currentUserRole = "user";
     updateUserInfo();
-    onOperationCompleted(QString("Вход выполнен: %1 (%2)").arg(login).arg(role));
+    onOperationCompleted(QString("Вход выполнен: %1").arg(login));
 }
 
 void MainWindow::onUserLoggedOut() {

@@ -11,7 +11,7 @@
 #include <QInputDialog>
 #include "AuthManager.h"
 #include "Database.h"
-#include "SQLManager.h"
+#include "SqlManager.h"
 
 class DialogAuth : public QDialog {
     Q_OBJECT

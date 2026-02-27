@@ -14,16 +14,18 @@ file(REMOVE_RECURSE
   "CMakeFiles/bank_system.dir/src/BankDAO.cpp.o.d"
   "CMakeFiles/bank_system.dir/src/Database.cpp.o"
   "CMakeFiles/bank_system.dir/src/Database.cpp.o.d"
+  "CMakeFiles/bank_system.dir/src/DialogAuth.cpp.o"
+  "CMakeFiles/bank_system.dir/src/DialogAuth.cpp.o.d"
   "CMakeFiles/bank_system.dir/src/FileManager.cpp.o"
   "CMakeFiles/bank_system.dir/src/FileManager.cpp.o.d"
   "CMakeFiles/bank_system.dir/src/MainWindow.cpp.o"
   "CMakeFiles/bank_system.dir/src/MainWindow.cpp.o.d"
+  "CMakeFiles/bank_system.dir/src/SqlManager.cpp.o"
+  "CMakeFiles/bank_system.dir/src/SqlManager.cpp.o.d"
   "CMakeFiles/bank_system.dir/src/User.cpp.o"
   "CMakeFiles/bank_system.dir/src/User.cpp.o.d"
   "bank_system"
   "bank_system.pdb"
-  "bank_system_autogen/mocs_compilation.cpp"
-  "bank_system_autogen/timestamp"
 )
 
 # Per-language clean rules from dependency scanning.

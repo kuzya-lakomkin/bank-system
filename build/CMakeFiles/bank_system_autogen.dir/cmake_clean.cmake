@@ -1,7 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/bank_system_autogen"
   "bank_system_autogen/mocs_compilation.cpp"
-  "bank_system_autogen/timestamp"
 )
 
 # Per-language clean rules from dependency scanning.

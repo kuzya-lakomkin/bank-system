@@ -7,7 +7,7 @@
 #include <QSqlError>
 #include <QDebug>
 #include <QCryptographicHash>
-#include "SQLManager.h"
+#include "SqlManager.h"
 using namespace std;
 
 class Database : public QObject {

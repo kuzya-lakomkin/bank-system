@@ -13,7 +13,7 @@
 #include "DialogAuth.h"
 #include "Database.h"
 #include "AuthManager.h"
-#include "SQLManager.h"
+#include "SqlManager.h"
 using namespace std;
 
 int main(int argc, char *argv[]) {
@@ -139,7 +139,7 @@ int main(int argc, char *argv[]) {
         }
         
         // Создаем главное окно
-        MainWindow* window = new MainWindow(database, authManager, currentUser);
+        MainWindow* window = new MainWindow();
         window->setWindowTitle("Банковская система - " + currentUser);
         window->show();
         

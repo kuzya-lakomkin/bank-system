@@ -73,7 +73,7 @@ private slots:
     //для BankDAO
     void onOperationCompleted(const QString &message);
     void onErrorOccurred(const QString &error);
-    void onUserLoggedIn(const QString &login, const QString &role);
+    void onUserLoggedIn(const QString &login);
     void onUserLoggedOut();
 
 private:

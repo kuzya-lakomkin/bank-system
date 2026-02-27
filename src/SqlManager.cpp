@@ -1,4 +1,4 @@
-#include "SQLManager.h"
+#include "SqlManager.h"
 
 SQLManager::SQLManager(QObject *parent) : QObject(parent) {}
 

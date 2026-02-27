@@ -1,73 +1,53 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'AuthManager.h'
 **
-** Created by: The Qt Meta Object Compiler version 68 (Qt 6.4.2)
+** Created by: The Qt Meta Object Compiler version 68 (Qt 6.2.4)
 **
 ** WARNING! All changes made in this file will be lost!
 *****************************************************************************/
 
 #include <memory>
 #include "../../../src/AuthManager.h"
+#include <QtCore/qbytearray.h>
 #include <QtCore/qmetatype.h>
 #if !defined(Q_MOC_OUTPUT_REVISION)
 #error "The header file 'AuthManager.h' doesn't include <QObject>."
 #elif Q_MOC_OUTPUT_REVISION != 68
-#error "This file was generated using the moc from 6.4.2. It"
+#error "This file was generated using the moc from 6.2.4. It"
 #error "cannot be used with the include files from this version of Qt."
 #error "(The moc has changed too much.)"
-#endif
-
-#ifndef Q_CONSTINIT
-#define Q_CONSTINIT
 #endif
 
 QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
-namespace {
 struct qt_meta_stringdata_AuthManager_t {
-    uint offsetsAndSizes[20];
-    char stringdata0[12];
-    char stringdata1[15];
-    char stringdata2[1];
-    char stringdata3[5];
-    char stringdata4[17];
-    char stringdata5[8];
-    char stringdata6[14];
-    char stringdata7[5];
-    char stringdata8[14];
-    char stringdata9[6];
+    const uint offsetsAndSize[20];
+    char stringdata0[97];
 };
 #define QT_MOC_LITERAL(ofs, len) \
-    uint(sizeof(qt_meta_stringdata_AuthManager_t::offsetsAndSizes) + ofs), len 
-Q_CONSTINIT static const qt_meta_stringdata_AuthManager_t qt_meta_stringdata_AuthManager = {
+    uint(offsetof(qt_meta_stringdata_AuthManager_t, stringdata0) + ofs), len 
+static const qt_meta_stringdata_AuthManager_t qt_meta_stringdata_AuthManager = {
     {
-        QT_MOC_LITERAL(0, 11),  // "AuthManager"
-        QT_MOC_LITERAL(12, 14),  // "passwordHashed"
-        QT_MOC_LITERAL(27, 0),  // ""
-        QT_MOC_LITERAL(28, 4),  // "hash"
-        QT_MOC_LITERAL(33, 16),  // "passwordVerified"
-        QT_MOC_LITERAL(50, 7),  // "success"
-        QT_MOC_LITERAL(58, 13),  // "saltGenerated"
-        QT_MOC_LITERAL(72, 4),  // "salt"
-        QT_MOC_LITERAL(77, 13),  // "errorOccurred"
-        QT_MOC_LITERAL(91, 5)   // "error"
+QT_MOC_LITERAL(0, 11), // "AuthManager"
+QT_MOC_LITERAL(12, 14), // "passwordHashed"
+QT_MOC_LITERAL(27, 0), // ""
+QT_MOC_LITERAL(28, 4), // "hash"
+QT_MOC_LITERAL(33, 16), // "passwordVerified"
+QT_MOC_LITERAL(50, 7), // "success"
+QT_MOC_LITERAL(58, 13), // "saltGenerated"
+QT_MOC_LITERAL(72, 4), // "salt"
+QT_MOC_LITERAL(77, 13), // "errorOccurred"
+QT_MOC_LITERAL(91, 5) // "error"
+
     },
-    "AuthManager",
-    "passwordHashed",
-    "",
-    "hash",
-    "passwordVerified",
-    "success",
-    "saltGenerated",
-    "salt",
-    "errorOccurred",
-    "error"
+    "AuthManager\0passwordHashed\0\0hash\0"
+    "passwordVerified\0success\0saltGenerated\0"
+    "salt\0errorOccurred\0error"
 };
 #undef QT_MOC_LITERAL
-} // unnamed namespace
 
-Q_CONSTINIT static const uint qt_meta_data_AuthManager[] = {
+static const uint qt_meta_data_AuthManager[] = {
 
  // content:
       10,       // revision
@@ -95,31 +75,6 @@ Q_CONSTINIT static const uint qt_meta_data_AuthManager[] = {
        0        // eod
 };
 
-Q_CONSTINIT const QMetaObject AuthManager::staticMetaObject = { {
-    QMetaObject::SuperData::link<QObject::staticMetaObject>(),
-    qt_meta_stringdata_AuthManager.offsetsAndSizes,
-    qt_meta_data_AuthManager,
-    qt_static_metacall,
-    nullptr,
-    qt_incomplete_metaTypeArray<qt_meta_stringdata_AuthManager_t,
-        // Q_OBJECT / Q_GADGET
-        QtPrivate::TypeAndForceComplete<AuthManager, std::true_type>,
-        // method 'passwordHashed'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
-        // method 'passwordVerified'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<bool, std::false_type>,
-        // method 'saltGenerated'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>,
-        // method 'errorOccurred'
-        QtPrivate::TypeAndForceComplete<void, std::false_type>,
-        QtPrivate::TypeAndForceComplete<const QString &, std::false_type>
-    >,
-    nullptr
-} };
-
 void AuthManager::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
 {
     if (_c == QMetaObject::InvokeMetaMethod) {
@@ -136,34 +91,50 @@ void AuthManager::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
         int *result = reinterpret_cast<int *>(_a[0]);
         {
             using _t = void (AuthManager::*)(const QString & );
-            if (_t _q_method = &AuthManager::passwordHashed; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&AuthManager::passwordHashed)) {
                 *result = 0;
                 return;
             }
         }
         {
             using _t = void (AuthManager::*)(bool );
-            if (_t _q_method = &AuthManager::passwordVerified; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&AuthManager::passwordVerified)) {
                 *result = 1;
                 return;
             }
         }
         {
             using _t = void (AuthManager::*)(const QString & );
-            if (_t _q_method = &AuthManager::saltGenerated; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&AuthManager::saltGenerated)) {
                 *result = 2;
                 return;
             }
         }
         {
             using _t = void (AuthManager::*)(const QString & );
-            if (_t _q_method = &AuthManager::errorOccurred; *reinterpret_cast<_t *>(_a[1]) == _q_method) {
+            if (*reinterpret_cast<_t *>(_a[1]) == static_cast<_t>(&AuthManager::errorOccurred)) {
                 *result = 3;
                 return;
             }
         }
     }
 }
+
+const QMetaObject AuthManager::staticMetaObject = { {
+    QMetaObject::SuperData::link<QObject::staticMetaObject>(),
+    qt_meta_stringdata_AuthManager.offsetsAndSize,
+    qt_meta_data_AuthManager,
+    qt_static_metacall,
+    nullptr,
+qt_incomplete_metaTypeArray<qt_meta_stringdata_AuthManager_t
+, QtPrivate::TypeAndForceComplete<AuthManager, std::true_type>, QtPrivate::TypeAndForceComplete<void, std::false_type>, QtPrivate::TypeAndForceComplete<const QString &, std::false_type>, QtPrivate::TypeAndForceComplete<void, std::false_type>, QtPrivate::TypeAndForceComplete<bool, std::false_type>, QtPrivate::TypeAndForceComplete<void, std::false_type>, QtPrivate::TypeAndForceComplete<const QString &, std::false_type>, QtPrivate::TypeAndForceComplete<void, std::false_type>, QtPrivate::TypeAndForceComplete<const QString &, std::false_type>
+
+
+
+>,
+    nullptr
+} };
+
 
 const QMetaObject *AuthManager::metaObject() const
 {

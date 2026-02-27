@@ -13,6 +13,7 @@ find_package(Qt6 REQUIRED COMPONENTS
     Widgets 
     Sql
     Gui
+    PrintSupport
 )
 
 # Добавление исходных файлов
@@ -24,7 +25,7 @@ set(SOURCES
     src/BankDAO.cpp
     src/AuthManager.cpp
     src/User.cpp
-    src/SQLManager.cpp
+    src/SqlManager.cpp
     src/MainWindow.cpp
     src/DialogAuth.cpp
 )
@@ -36,15 +37,18 @@ set(HEADERS
     src/BankDAO.h
     src/AuthManager.h
     src/User.h
-    src/SQLManager.h
+    src/SqlManager.h
     src/MainWindow.h
     src/DialogAuth.h
 )
 
 # Добавление ресурсов (если есть)
-set(RESOURCES
-    resources/icons.qrc
-)
+set(RESOURCES "")
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/resources/icons.qrc")
+    list(APPEND RESOURCES resources/icons.qrc)
+else()
+    message(WARNING "Файл ресурсов resources/icons.qrc не найден — собираем без ресурсов.")
+endif()
 
 # Создание исполняемого файла
 add_executable(${PROJECT_NAME} ${SOURCES} ${HEADERS} ${RESOURCES})
@@ -61,6 +65,7 @@ target_link_libraries(${PROJECT_NAME}
     Qt6::Widgets
     Qt6::Sql
     Qt6::Gui
+    Qt6::PrintSupport
 )
 
 # Копирование SQL файла в директорию сборки
